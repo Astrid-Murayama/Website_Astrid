@@ -118,6 +118,19 @@
                             </a>
                         </li>
                         <li>
+                            <a href="https://marugotoinc.jp/lp_const/" target="_blank">
+                                <div class="portfolio-img">
+                                    <img src="/img/web/fv_marugoto.webp" alt="">
+                                    <p class="txt-hide">サイトを見る</p>
+                                </div>
+                                <div class="info-box">
+                                    <p class="company-name">マルゴト株式会社</p>
+                                    <p class="category">ランディングページ</p>
+                                </div>
+                                <p class="work-info text-indent">建設業界向け採用支援LPを制作しました。課題共感セクションでユーザーの悩みを可視化し、実績を交えた解決提案で信頼感を訴求しました。企業が安心して問い合わせや資料請求できるデザインに仕上げています。</p>
+                            </a>
+                        </li>
+                        <li>
                             <a href="/web/demo-site_preview_barber.php" target="_blank">
                                 <div class="portfolio-img">
                                     <img src="/img/web/fv_ barber.webp" alt="">

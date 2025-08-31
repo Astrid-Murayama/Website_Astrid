@@ -79,11 +79,15 @@
                         <li><img src="/img/banner/banner_dx-1.webp" alt=""></li>
                         <li><img src="/img/banner/banner_vegetables.webp" alt=""></li>
                         <li><img src="/img/banner/banner_demo_cafe.webp" alt=""></li>
+                        <li><img src="/img/banner/growth-canvas_1.webp" alt=""></li>
+                        <li><img src="/img/banner/growth_canvas-2.webp" alt=""></li>
                         <li><img src="/img/banner/banner_line.webp" alt=""></li>
                         <li><img src="/img/banner/banner_instagram.webp" alt=""></li>
                         <li><img src="/img/banner/banner_house-support.webp" alt=""></li>
                         <li><img src="/img/banner/banner_senior-lp.webp" alt=""></li>
                         <li><img src="/img/banner/banner_housemaid.webp" alt=""></li>
+                        <li><img src="/img/banner/2025.6.24_thumbnail_marugoto.webp" alt=""></li>
+                        <li><img src="/img/banner/2025.6.25_thumbnail_marugoto.webp" alt=""></li>
                         <li><img src="/img/banner/banner_house-sale.webp" alt=""></li>
                         <li><img src="/img/banner/banner_job-change.webp" alt=""></li>
                         <li><img src="/img/banner/banner_father-day.webp" alt=""></li>
@@ -91,6 +95,10 @@
                         <li><img src="/img/banner/banner_sale.webp" alt=""></li>
                         <li><img src="/img/banner/banner_demo_clothes.webp" alt=""></li>
                         <li><img src="/img/banner/banner_dx-2.webp" alt=""></li>
+                        <li><img src="/img/banner/2025.8.23_thumbnail_marugoto-2.webp" alt=""></li>
+                        <li><img src="/img/banner/2025.8.22_thumbnail_marugoto.webp" alt=""></li>
+                        <li><img src="/img/banner/2025.8.25_thumbnail_marugoto-2.webp" alt=""></li>
+                        <li><img src="/img/banner/2025.8.25_thumbnail_marugoto.webp" alt=""></li>
                     </ul>
                 </div>
 

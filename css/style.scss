@@ -2666,12 +2666,12 @@ portfolioへのスタイル指定
       grid-template-columns: auto;
       grid-template-rows: repeat(6, 1fr);
       grid-template-areas:
-        "A B D E F G I L M N O Q R"
-        "A B D E F G I L M N O Q R"
-        "A B D E F G J L M N O Q R"
-        "A C D E F H J L M N P Q R"
-        "A C D E F H K L M N P Q R"
-        "A C D E F H K L M N P Q R";
+        "A B D E F G I K N P Q R S U W Y"
+        "A B D E F G I K N P Q R S U W Y"
+        "A B D E F G I L N P Q R S U W Y"
+        "A C D E F H J L O P Q R T V X Z"
+        "A C D E F H J M O P Q R T V X Z"
+        "A C D E F H J M O P Q R T V X Z";
       @include m.media(tab) {
         margin-inline: auto;
         width: min(100%, 600px);
@@ -2682,15 +2682,21 @@ portfolioへのスタイル指定
           "B C"
           "D D"
           "E F"
-          "G H"
-          "I I"
-          "J J"
+          "G G"
+          "H H"
+          "I J"
           "K K"
           "L L"
-          "M N"
-          "O P"
-          "Q Q"
-          "R R";
+          "M M"
+          "N N"
+          "O O"
+          "P P"
+          "Q R"
+          "S T"
+          "U U"
+          "V V"
+          "W X"
+          "Y Z";
       }
     }
     ul li:nth-child(1) {
@@ -2746,6 +2752,30 @@ portfolioへのスタイル指定
     }
     ul li:nth-child(18) {
       grid-area: R;
+    }
+    ul li:nth-child(19) {
+      grid-area: S;
+    }
+    ul li:nth-child(20) {
+      grid-area: T;
+    }
+    ul li:nth-child(21) {
+      grid-area: U;
+    }
+    ul li:nth-child(22) {
+      grid-area: V;
+    }
+    ul li:nth-child(23) {
+      grid-area: W;
+    }
+    ul li:nth-child(24) {
+      grid-area: X;
+    }
+    ul li:nth-child(25) {
+      grid-area: Y;
+    }
+    ul li:nth-child(26) {
+      grid-area: Z;
     }
   }
 

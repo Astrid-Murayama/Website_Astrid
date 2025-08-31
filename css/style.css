@@ -2922,7 +2922,7 @@ portfolioへのスタイル指定
   gap: 30px;
   grid-template-columns: auto;
   grid-template-rows: repeat(6, 1fr);
-  grid-template-areas: "A B D E F G I L M N O Q R" "A B D E F G I L M N O Q R" "A B D E F G J L M N O Q R" "A C D E F H J L M N P Q R" "A C D E F H K L M N P Q R" "A C D E F H K L M N P Q R";
+  grid-template-areas: "A B D E F G I K N P Q R S U W Y" "A B D E F G I K N P Q R S U W Y" "A B D E F G I L N P Q R S U W Y" "A C D E F H J L O P Q R T V X Z" "A C D E F H J M O P Q R T V X Z" "A C D E F H J M O P Q R T V X Z";
 }
 @media screen and (max-width: 1023px) {
   .portfolio__banner-body ul {
@@ -2930,7 +2930,7 @@ portfolioへのスタイル指定
     width: min(100%, 600px);
     height: auto;
     grid-template-rows: repeat(13, auto);
-    grid-template-areas: "A A" "B C" "D D" "E F" "G H" "I I" "J J" "K K" "L L" "M N" "O P" "Q Q" "R R";
+    grid-template-areas: "A A" "B C" "D D" "E F" "G G" "H H" "I J" "K K" "L L" "M M" "N N" "O O" "P P" "Q R" "S T" "U U" "V V" "W X" "Y Z";
   }
 }
 .portfolio__banner-body ul li:nth-child(1) {
@@ -2986,6 +2986,30 @@ portfolioへのスタイル指定
 }
 .portfolio__banner-body ul li:nth-child(18) {
   grid-area: R;
+}
+.portfolio__banner-body ul li:nth-child(19) {
+  grid-area: S;
+}
+.portfolio__banner-body ul li:nth-child(20) {
+  grid-area: T;
+}
+.portfolio__banner-body ul li:nth-child(21) {
+  grid-area: U;
+}
+.portfolio__banner-body ul li:nth-child(22) {
+  grid-area: V;
+}
+.portfolio__banner-body ul li:nth-child(23) {
+  grid-area: W;
+}
+.portfolio__banner-body ul li:nth-child(24) {
+  grid-area: X;
+}
+.portfolio__banner-body ul li:nth-child(25) {
+  grid-area: Y;
+}
+.portfolio__banner-body ul li:nth-child(26) {
+  grid-area: Z;
 }
 .portfolio__scrollbar {
   position: fixed;

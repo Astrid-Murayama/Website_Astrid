@@ -40,7 +40,6 @@
 </head>
 <body>
 
-    <!-- 開発用にOFF -->
     <div class="shutter"></div>
     <div class="wrapper">
 
@@ -62,11 +61,6 @@
                         <div class="hero__text-clip">
                             <p>Tsukasa Murayama</p>
                         </div>
-                        <!-- <h1>
-                            <span class="hero__ttl hero__ttl--main">FREELANCE</span>
-                            <span class="hero__ttl hero__ttl--img"><img src="/img/home/text_astrid-works.svg" alt=""></span>
-                            <span class="hero__ttl hero__ttl--sub">Web Creator & Graphic Designer</span>
-                        </h1> -->
 
                         <h1>
                             <span class="hero__ttl hero__ttl--main">FREELANCE</span>
@@ -184,7 +178,7 @@
                             </figure>
                             <figure id="item11" class="carouselItem trans3d">
                                 <div class="carouselItemInner trans3d">
-                                    <img src="/img/web/fv_service-top.webp" alt="">
+                                    <img src="/img/web/fv_marugoto.webp" alt="">
                                 </div>
                             </figure>
                             <figure id="item12" class="carouselItem trans3d">
